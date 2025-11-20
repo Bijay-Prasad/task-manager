@@ -85,10 +85,7 @@ npm install
 npm run dev
 ```
 
-Now You can redirect to this to test and explore our app
-```bash
-http://localhost:3000
-```
+Now Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 
 ---
