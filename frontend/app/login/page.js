@@ -100,6 +100,12 @@ export default function Login() {
             </span>
           </p>
         </div>
+
+        <div>
+          <p className="text-gray-400 text-xs mt-4 text-center"><span className="text-black">Admin: </span>admin@gmail.com | 12345678</p>
+          <p className="text-gray-400 text-xs mt-4 text-center"><span className="text-black">Manager: </span>bijay@gmail.com | 12345678</p>
+          <p className="text-gray-400 text-xs mt-4 text-center"><span className="text-black">User/Employee: </span>jyoti@gmail.com | 12345678</p>
+        </div>
       </div>
     </div>
   );
