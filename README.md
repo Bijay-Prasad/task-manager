@@ -57,20 +57,39 @@ git clone https://github.com/yourusername/task-management-admin.git
 cd task-management-admin
 ```
 
-### 2. Setup Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-### 4. Environment Variables
+### 2. Environment Variables
 Create a .env file in the backend directory with the following keys:
 ```bash
 PORT=5000
 MONGO_URI=your_mongodb_uri
 JWT_SECRET=your_secret_key
 ```
+
+### 3. Setup Backend
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+If you see this in your terminal, then your backend setup is completed
+```bash
+Server running on port - http://localhost:5000
+MongoDB connected
+```
+
+### 4. Setup Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Now You can redirect to this to test and explore our app
+```bash
+http://localhost:3000
+```
+
 
 ---
 
